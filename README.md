@@ -28,7 +28,9 @@
 
 19yo, dni if -16
 
-^ idm brief interactions but i do not want to be friends lol
+^
+
+idm brief interactions but i do not want to be friends lol
 
 c+h enc!!! i luv cuddling w people. :3 
 
